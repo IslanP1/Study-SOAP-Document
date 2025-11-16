@@ -1,0 +1,76 @@
+<xs:schema
+        xmlns:xs="http://www.w3.org/2001/XMLSchema"
+        targetNamespace="http://calculadora.com/calculadora"
+        xmlns:tns="http://calculadora.com/calculadora"
+        elementFormDefault="qualified">
+    <xs:element name="SomarRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="a" type="xs:double"></xs:element>
+                <xs:element name="b" type="xs:double"></xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="SomarResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="resultado" type="xs:double"></xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+
+    <xs:element name="SubtrairRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="a" type="xs:double"></xs:element>
+                <xs:element name="b" type="xs:double"></xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="SubtrairResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="resultado" type="xs:double"></xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+
+    <xs:element name="MultiplicarRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="a" type="xs:double"></xs:element>
+                <xs:element name="b" type="xs:double"></xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="MultiplicarResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="resultado" type="xs:double"></xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+
+    <xs:element name="DividirRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="a" type="xs:double"></xs:element>
+                <xs:element name="b" type="xs:double"></xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="DividirResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="resultado" type="xs:double"></xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
